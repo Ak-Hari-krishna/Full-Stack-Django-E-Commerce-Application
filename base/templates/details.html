@@ -1,0 +1,13 @@
+{% extends 'main.html' %}
+{% block content %}
+<h2>Details</h2>
+<div class="details">
+    <img src="{{data.image.url}}" alt="">
+    div <div class="details-desc">
+        <h2>desc={{data.desc}}</h2>
+        <h2>price={{data.price}}</h2>
+        <button>Add to cart</button>
+        
+    </div>
+</div>
+{% endblock content %}

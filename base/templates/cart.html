@@ -1,0 +1,28 @@
+{% extends 'main.html' %} 
+{% block content %}
+<h2>cart page</h2>
+<center>
+    <h3>This is cart page</h3>
+    
+    <div class="main-p">
+        {% for i in cart_products %}
+        <div class="p">
+            
+            <div class="con">
+                <h2>{{i.category}}</h2>
+                <h2>{{i.name}}</h2>
+                <h2>{{i.desc}}</h2>
+                <h2>price={{i.price}}</h2>
+                <!-- <button class="btn1" type="submit">Details</button> -->
+                <a href="{% url 'details' i.id %}">Details</a>
+                <a href="{% url 'addtocart' i.id %}">Add to product</a>
+            </div>
+            
+            
+        </div>
+        
+        {% endfor %}
+    </div>
+    
+</center>
+{% endblock content %}

@@ -1,0 +1,21 @@
+{% extends 'main.html' %} 
+{% block content %}
+<h2>login page</h2>
+<center>
+    <form action="" method="post">
+        {% csrf_token %}
+
+        <label for="">Username</label><br>
+        <input type="text" name="username"><br>
+
+        <label for="">Password</label><br>
+        <input type="password" name="password"><br>
+
+        <input type="submit"><br>
+
+        <a href="{% url 'register' %}">Sign Up</a>
+
+    </form>
+</center>
+{% endblock content %}
+
